@@ -10,6 +10,10 @@ Start with the [tracker setup guide](flutter_app/README.md) for database setup, 
 
 The repository excludes local credentials, database contents, uploaded documents and generated builds. The legacy Scout prototype below has its own frontend, API and database.
 
+## Release status
+
+The local preview includes profiles, linked tasks, pitch decks, team access and operational reports. Production rollout still needs verified account recovery and an institutional data migration. Start with fictional records while setting up the local app.
+
 ---
 
 # Legacy Scout discovery tool
