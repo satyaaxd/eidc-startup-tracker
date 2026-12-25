@@ -1,0 +1,18 @@
+name: eidc-tracker
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: eidc
+      POSTGRES_DB: eidc
+      POSTGRES_PASSWORD: ${EIDC_PASSWORD:?missing local database password}
+    ports:
+      - "127.0.0.1:15432:5432"
+    volumes:
+      - data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "eidc"]
+      interval: 2s
+      retries: 15
+volumes:
+  data:
